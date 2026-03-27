@@ -1,0 +1,51 @@
+
+User 1
+Name : Arjun
+Age  : 28
+Role : Developer
+
+User 2
+Name : Kavya
+Age  : 25
+Role : Designer
+
+User 3
+Name : Venkatesh
+Age  : 34
+Role : Manager
+
+User 4
+Name : Divya
+Age  : 27
+Role : Tester
+
+User 5
+Name : Suresh
+Age  : 31
+Role : DevOps
+
+User 6
+Name : Ananya
+Age  : 26
+Role : Analyst
+
+User 7
+Name : Ravi
+Age  : 33
+Role : Architect
+    
+
+User 8
+Name : Priya
+Age  : 24
+Role : Intern
+
+User 9
+Name : Karthik
+Age  : 30
+Role : Tester
+
+User 10
+Name : Meena
+Age  : 29
+Role : HR
